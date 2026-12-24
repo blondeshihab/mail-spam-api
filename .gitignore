@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+*.ipynb
+*.pdf
+*.png
+docker_test_report.json
+.ipynb_checkpoints/
